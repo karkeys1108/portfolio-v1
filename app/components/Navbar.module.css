@@ -1,0 +1,50 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    padding: 2rem 3rem;
+    z-index: 100;
+}
+
+.navList {
+    display: flex;
+    gap: 3rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navItem {
+    position: relative;
+}
+
+.navLink {
+    position: relative;
+    color: var(--text-main);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+    display: inline-block;
+    padding-bottom: 0.25rem;
+    font-family: var(--font-raleway), sans-serif;
+}
+
+.navLink:hover {
+    color: var(--text-accent);
+}
+
+.underline {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--text-main), var(--text-accent));
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.underlineActive {
+    width: 100%;
+}
